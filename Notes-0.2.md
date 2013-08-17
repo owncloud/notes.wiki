@@ -36,7 +36,7 @@
 
 
 ## Create a note
-Creates a new note and returns the note
+Creates a new note and returns the note. This does not set any title or content. The returned JSON includes an id which can be used to create an update request.
 
 * **Status**: Implemented
 * **Method**: POST
@@ -53,7 +53,7 @@ Creates a new note and returns the note
 ```
 
 ## Update a note
-Deletes a note with the id noteId
+Updates a note with the id noteId
 
 * **Status**: Implemented
 * **Method**: PUT
