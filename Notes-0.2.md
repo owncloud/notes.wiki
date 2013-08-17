@@ -53,7 +53,7 @@ Creates a new note and returns the note. This does not set any title or content.
 ```
 
 ## Update a note
-Updates a note with the id noteId
+Updates a note with the id noteId. Always update your app with the returned title because the title can be renamed if there are collisions on the server
 
 * **Status**: Implemented
 * **Method**: PUT
@@ -71,9 +71,9 @@ Updates a note with the id noteId
 ```js
 {
     id: 76,
-    content: "",
+    content: "New content",
     modified: 1376753464,
-    title: ""
+    title: "New title"
 }
 ```
 
