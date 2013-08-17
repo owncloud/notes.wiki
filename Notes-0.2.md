@@ -16,7 +16,7 @@
 ]
 ```
 
-## Get a notes
+## Get a note
 
 * **Status**: Implemented
 * **Method**: GET
