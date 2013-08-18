@@ -47,6 +47,7 @@ Creates a new note and returns the note. This does not set any title or content.
     content: "New content",
     title: "New title"
 }
+```
 * **Returns**:
 ```js
 {
