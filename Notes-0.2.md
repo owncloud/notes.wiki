@@ -36,7 +36,7 @@
 
 
 ## Create a note
-Creates a new note and returns the note. This does not set any title or content. The returned JSON includes an id which can be used to create an update request.
+Creates a new note and returns the note. The title is generated from the first line of the content. If no content is passed, a translated string **New note** will be returned as title
 
 * **Status**: Implemented
 * **Method**: POST
@@ -44,8 +44,7 @@ Creates a new note and returns the note. This does not set any title or content.
 * **Parameters**: 
 ```js
 {
-    content: "New content",
-    title: "New title"
+    content: "New content"
 }
 ```
 * **Returns**:
@@ -59,7 +58,7 @@ Creates a new note and returns the note. This does not set any title or content.
 ```
 
 ## Update a note
-Updates a note with the id noteId. Always update your app with the returned title because the title can be renamed if there are collisions on the server
+Updates a note with the id noteId. Always update your app with the returned title because the title can be renamed if there are collisions on the server. The title is generated from the first line of the content. If no content is passed, a translated string **New note** will be returned as title
 
 * **Status**: Implemented
 * **Method**: PUT
@@ -68,7 +67,6 @@ Updates a note with the id noteId. Always update your app with the returned titl
 ```js
 {
     content: "New content",
-    title: "New title"
 }
 ```
 * **Return codes**:
