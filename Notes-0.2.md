@@ -41,7 +41,12 @@ Creates a new note and returns the note. This does not set any title or content.
 * **Status**: Implemented
 * **Method**: POST
 * **Route**: /notes
-* **Parameters**: None
+* **Parameters**: 
+```js
+{
+    content: "New content",
+    title: "New title"
+}
 * **Returns**:
 ```js
 {
