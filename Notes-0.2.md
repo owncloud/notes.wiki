@@ -3,7 +3,8 @@
 * **Status**: Implemented
 * **Method**: GET
 * **Route**: /notes
-* **Parameters**: none
+* **Parameters**: 
+  * **exclude** (0.5): fields which should be excluded, seperated with a comma (e.g.: ?exclude=content,title)
 * **Returns**:
 ```js
 [
