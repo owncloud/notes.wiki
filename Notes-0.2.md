@@ -22,7 +22,8 @@
 * **Status**: Implemented
 * **Method**: GET
 * **Route**: /notes/{noteId}
-* **Parameters**: none
+* **Parameters**: 
+  * **exclude** (since 0.6): fields which should be excluded, seperated with a comma e.g.: **?
 * **Return codes**:
  * **HTTP 404**: If the note does not exist
 * **Returns**:
