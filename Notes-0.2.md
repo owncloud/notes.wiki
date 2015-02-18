@@ -76,10 +76,10 @@ Updates a note with the id noteId. Always update your app with the returned titl
 * **Returns**: 
 ```js
 {
-    id: 76,
-    content: "New content",
-    modified: 1376753464,
-    title: "New title"
+    "id": 76,
+    "content": "New content",
+    "modified": 1376753464,
+    "title": "New title"
 }
 ```
 
