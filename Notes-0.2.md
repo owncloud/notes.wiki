@@ -9,10 +9,10 @@
 ```js
 [
     {
-        id: 76,
-        modified: 1376753464,
-        title: "New note"
-        content: "New note\n and something more",
+        "id": 76,
+        "modified": 1376753464,
+        "title": "New note"
+        "content": "New note\n and something more",
     }, // etc
 ]
 ```
@@ -29,10 +29,10 @@
 * **Returns**:
 ```js
 {
-    id: 76,
-    modified: 1376753464,
-    title: "New note"
-    content: "New note\n and something more",
+    "id": 76,
+    "modified": 1376753464,
+    "title": "New note"
+    "content": "New note\n and something more",
 }
 ```
 
@@ -46,16 +46,16 @@ Creates a new note and returns the note. The title is generated from the first l
 * **Parameters**: 
 ```js
 {
-    content: "New content"
+    "content": "New content"
 }
 ```
 * **Returns**:
 ```js
 {
-    id: 76,
-    content: "",
-    modified: 1376753464,
-    title: ""
+    "id": 76,
+    "content": "",
+    "modified": 1376753464,
+    "title": ""
 }
 ```
 
@@ -68,7 +68,7 @@ Updates a note with the id noteId. Always update your app with the returned titl
 * **Parameters**: 
 ```js
 {
-    content: "New content",
+    "content": "New content",
 }
 ```
 * **Return codes**:
