@@ -3,16 +3,17 @@
 * **Status**: Implemented
 * **Method**: GET
 * **Route**: /notes
-* **Parameters**: 
-  * **exclude** (since 0.5): fields which should be excluded, seperated with a comma e.g.: **?exclude=content,title**
+* **Parameters**:
+  * **exclude** (since 0.5): fields which should be excluded, separated with a comma e.g.: **?exclude=content,title**
 * **Returns**:
 ```js
 [
     {
         "id": 76,
         "modified": 1376753464,
-        "title": "New note"
+        "title": "New note",
         "content": "New note\n and something more",
+        "favorite": false
     }, // etc
 ]
 ```
